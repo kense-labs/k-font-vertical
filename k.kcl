@@ -1,6 +1,6 @@
 package {
     name = "font_vertical"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1296 K 竖排文本布局 (用户界面 / 字体与排版)"
