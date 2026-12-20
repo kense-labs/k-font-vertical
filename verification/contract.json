@@ -1,0 +1,8 @@
+{
+  "scope": "东亚竖排文本（vertical-rl）列布局引擎，按栏高与字高计算竖栏数量并从右向左分配 X 栏坐标。",
+  "domain": "字形数、字高、栏宽与容器高度共 48 组竖排布局验证。",
+  "mutant": [
+    "    let last_col_x = (cols - 1) * col_w;",
+    "    let last_col_x = 0;"
+  ]
+}
