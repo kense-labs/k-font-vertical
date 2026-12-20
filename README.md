@@ -1,6 +1,6 @@
 # k-font-vertical
 
-K1296 · 竖排文本布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1296 · 竖排文本布局 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 东亚竖排文本（vertical-rl）列布局引擎，按栏高与字高计算竖栏数量并从右向左分配 X 栏坐标。
 
@@ -11,7 +11,7 @@ K1296 · 竖排文本布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_vertical;`：
 
 ```sh
-k add kense-labs/k-font-vertical --version "^0.1.0"
+k add kense-labs/k-font-vertical --version "^0.1.1"
 k lock
 k audit
 ```
