@@ -11,14 +11,14 @@ struct VerticalLayout {
     first_col_x: i64  = 0,
 }
 
-fn vertical_diagnostic(rc: i64) -> const u8[:] {
+inline fn vertical_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_vertical_metrics"; }
     if rc == 2 { return "container_shorter_than_glyph"; }
     return "unknown_error";
 }
 
-fn place_vertical(glyph_count: i64, glyph_h: i64, col_w: i64, max_h: i64) -> VerticalLayout {
+inline fn place_vertical(glyph_count: i64, glyph_h: i64, col_w: i64, max_h: i64) -> VerticalLayout {
     if glyph_count <= 0 || glyph_h <= 0 || col_w <= 0 || max_h <= 0 {
         return VerticalLayout { ok: false, rc: 1, .. };
     }
